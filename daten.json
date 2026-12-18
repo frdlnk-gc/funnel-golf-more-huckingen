@@ -1,0 +1,137 @@
+{
+ "firma": "Golf & More Huckingen",
+ "firma_genitiv": "von Golf & More Huckingen",
+ "stelle": "Greenkeeper (m/w/d)",
+ "ort": "Duisburg",
+ "plz": "47269",
+ "branche": "galabau",
+ "stelle_id": 1565,
+ "farbe_primary": "#4F7A16",
+ "farbe_secondary": "#A9CD39",
+ "region_badge": "Duisburg & Umgebung",
+ "benefit_top": "Quereinsteiger willkommen",
+ "benefits": [
+  "Unbefristeter Arbeitsvertrag in Vollzeit",
+  "Sicherer Arbeitsplatz mit langfristiger Perspektive und marktgerechtem Gehalt",
+  "Junges, eingespieltes Team mit ehrlichem Teamgeist",
+  "Jobrad-Leasing und Fahrtkostenzuschuss",
+  "Kostenübernahme für berufliche Zertifizierungen und interne Karrierechancen",
+  "Hilfe bei der Wohnungssuche",
+  "Keine Montageeinsätze mit Übernachtung",
+  "Getränke-Flatrate, Betriebsausflüge, Mitarbeiter-Events und regelmäßige Firmenfeiern",
+  "Flache Hierarchien und strukturierte Abläufe"
+ ],
+ "aufgaben": [
+  "Du mähst die Rasenflächen und trimmst die Rasenkanten passgenau",
+  "Du säst Rasen ein oder verlegst Rollrasen",
+  "Bewässerung und Gewässerpflege",
+  "Wegebau und allgemeine Instandhaltung der Anlage",
+  "Du setzt Löcher und Fahnen und pflegst Bäume und Sträucher",
+  "Bunkerpflege mit den passenden Geräten und Maschinen",
+  "Du gehst routiniert und sorgsam mit unseren Maschinen um, z. B. Radlader, Sä- und Schneidemaschinen"
+ ],
+ "anforderung": "Idealerweise hast du eine abgeschlossene Ausbildung als Greenkeeper, Gärtner oder Landschaftsgärtner (m/w/d), in jedem Fall ist die Arbeit in und mit der Natur deine Leidenschaft. Quereinsteiger mit handwerklicher Begabung sind herzlich willkommen, Berufspraxis in der Gartenarbeit ist von Vorteil. Du packst mit an, hast technisches Geschick für kleinere Reparaturen, sprichst fließend Deutsch und bringst Eigeninitiative und Teamgeist mit. Führerschein Klasse B, eigener Pkw wünschenswert.",
+ "fachrichtungen_frage": "Was ist dein beruflicher Hintergrund?",
+ "fachrichtungen": [
+  {
+   "label": "Greenkeeper / Golfplatzpflege",
+   "icon": "⛳",
+   "qualifikationen": [
+    {
+     "label": "Ausgebildeter Greenkeeper",
+     "icon": "🎓"
+    },
+    {
+     "label": "Erfahrung in der Golfplatzpflege",
+     "icon": "💪"
+    },
+    {
+     "label": "Gerade ausgelernt",
+     "icon": "🌱"
+    }
+   ]
+  },
+  {
+   "label": "Gärtner / Landschaftsgärtner",
+   "icon": "🌿",
+   "qualifikationen": [
+    {
+     "label": "Ausgebildeter Gärtner",
+     "icon": "🎓"
+    },
+    {
+     "label": "Erfahren ohne Ausbildung",
+     "icon": "💪"
+    },
+    {
+     "label": "Gerade ausgelernt",
+     "icon": "🌱"
+    }
+   ]
+  },
+  {
+   "label": "Quereinstieg / handwerklich",
+   "icon": "🔧",
+   "qualifikationen": [
+    {
+     "label": "Ausbildung in anderem Beruf",
+     "icon": "📘"
+    },
+    {
+     "label": "Erfahrung in der Gartenarbeit",
+     "icon": "🌳"
+    },
+    {
+     "label": "Noch keine Berufserfahrung",
+     "icon": "🎒"
+    }
+   ]
+  }
+ ],
+ "fuehrerschein_optionen": [
+  {
+   "label": "Ja, Klasse B mit eigenem Pkw",
+   "icon": "🚗"
+  },
+  {
+   "label": "Ja, Klasse B",
+   "icon": "🪪"
+  },
+  {
+   "label": "Nein",
+   "icon": "❌"
+  }
+ ],
+ "ueber": {
+  "fakten": [
+   {
+    "zahl": "2001",
+    "label": "gegründet"
+   },
+   {
+    "zahl": "25",
+    "label": "Mitarbeitende"
+   }
+  ],
+  "text": "Golf & More Huckingen ist eine Golfanlage im Duisburger Süden, gegründet 2001. 25 Mitarbeitende sorgen dafür, dass Platz und Anlage in Top-Zustand sind. Im Greenkeeping erwartet dich ein junges, eingespieltes Team, das vom ehrlichen Teamgeist lebt."
+ },
+ "kunde_tab": "153 Golf and More Huckingen",
+ "quelle": "https://golf-more-huckingen.green-careers.de",
+ "logo": "logo.png",
+ "hero_bild": "img/portal/lp-hero-team-maeher.jpg",
+ "bilder": [
+  "img/portal/lp-01-bunkerbau.jpg",
+  "img/portal/lp-02-bagger-bunker.jpg",
+  "img/portal/lp-03-fairway-maehen.jpg",
+  "img/portal/lp-05-duengerstreuer.jpg",
+  "img/portal/lp-06-artenvielfalt.jpg",
+  "img/portal/lp-07-driving-range.jpg"
+ ],
+ "karte": {
+  "bild": "img/karte.jpg",
+  "label": "Duisburg (47269)"
+ },
+ "meta_geo": [
+  "Altenbrucher Damm 92a, 47269 Duisburg"
+ ]
+}
