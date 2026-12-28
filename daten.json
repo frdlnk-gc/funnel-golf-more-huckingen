@@ -18,7 +18,7 @@
   "Kostenübernahme für berufliche Zertifizierungen und interne Karrierechancen",
   "Hilfe bei der Wohnungssuche",
   "Keine Montageeinsätze mit Übernachtung",
-  "Getränke-Flatrate, Betriebsausflüge, Mitarbeiter-Events und regelmäßige Firmenfeiern",
+  "Getränke-Flatrate, Betriebsausflüge, Team-Events und regelmäßige Firmenfeiern",
   "Flache Hierarchien und strukturierte Abläufe"
  ],
  "aufgaben": [
@@ -30,7 +30,7 @@
   "Bunkerpflege mit den passenden Geräten und Maschinen",
   "Du gehst routiniert und sorgsam mit unseren Maschinen um, z. B. Radlader, Sä- und Schneidemaschinen"
  ],
- "anforderung": "Idealerweise hast du eine abgeschlossene Ausbildung als Greenkeeper, Gärtner oder Landschaftsgärtner (m/w/d), in jedem Fall ist die Arbeit in und mit der Natur deine Leidenschaft. Quereinsteiger mit handwerklicher Begabung sind herzlich willkommen, Berufspraxis in der Gartenarbeit ist von Vorteil. Du packst mit an, hast technisches Geschick für kleinere Reparaturen, sprichst fließend Deutsch und bringst Eigeninitiative und Teamgeist mit. Führerschein Klasse B, eigener Pkw wünschenswert.",
+ "anforderung": "Idealerweise hast du eine abgeschlossene Ausbildung als Greenkeeper, Gärtner oder Landschaftsgärtner (m/w/d), in jedem Fall ist die Arbeit in und mit der Natur deine Leidenschaft. Quereinsteiger (m/w/d) mit handwerklicher Begabung sind herzlich willkommen, Berufspraxis in der Gartenarbeit ist von Vorteil. Du packst mit an, hast technisches Geschick für kleinere Reparaturen, sprichst fließend Deutsch und bringst Eigeninitiative und Teamgeist mit. Führerschein Klasse B, eigener Pkw wünschenswert.",
  "fachrichtungen_frage": "Was ist dein beruflicher Hintergrund?",
  "fachrichtungen": [
   {
@@ -39,7 +39,8 @@
    "qualifikationen": [
     {
      "label": "Ausgebildeter Greenkeeper",
-     "icon": "🎓"
+     "icon": "🎓",
+     "anzeige": "Ausgebildeter Greenkeeper (m/w/d)"
     },
     {
      "label": "Erfahrung in der Golfplatzpflege",
@@ -49,7 +50,8 @@
      "label": "Gerade ausgelernt",
      "icon": "🌱"
     }
-   ]
+   ],
+   "anzeige": "Greenkeeper (m/w/d) / Golfplatzpflege"
   },
   {
    "label": "Gärtner / Landschaftsgärtner",
@@ -57,7 +59,8 @@
    "qualifikationen": [
     {
      "label": "Ausgebildeter Gärtner",
-     "icon": "🎓"
+     "icon": "🎓",
+     "anzeige": "Ausgebildeter Gärtner (m/w/d)"
     },
     {
      "label": "Erfahren ohne Ausbildung",
@@ -67,7 +70,8 @@
      "label": "Gerade ausgelernt",
      "icon": "🌱"
     }
-   ]
+   ],
+   "anzeige": "Gärtner / Landschaftsgärtner (m/w/d)"
   },
   {
    "label": "Quereinstieg / handwerklich",
